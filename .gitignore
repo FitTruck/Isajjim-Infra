@@ -4,6 +4,7 @@ terraform.tfvars
 # Terraform 상태 파일 (모든 실제 값 포함)
 *.tfstate
 *.tfstate.backup
+*.tfplan
 .terraform/
 .terraform.lock.hcl
 
