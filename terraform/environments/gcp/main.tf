@@ -1,6 +1,5 @@
 module "networking" {
   source                   = "../../modules/gcp/networking"
-  project_id               = var.project_id
   project_name             = var.project_name
   region                   = var.region
   ai_subnet_cidr           = var.ai_subnet_cidr
